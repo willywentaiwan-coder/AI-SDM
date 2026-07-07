@@ -1,0 +1,97 @@
+{
+  "project": "AI-Supported Shared Decision Making in Taiwan Healthcare",
+  "created_at": "2026-07-06",
+  "status": "source placeholders",
+  "notes": [
+    {
+      "topic": "Shared Decision Making",
+      "status": "to_be_added",
+      "suggested_sources": [
+        "International SDM research and decision aid standards",
+        "Taiwan healthcare quality and patient safety policy materials",
+        "Hospital-level SDM implementation cases in Taiwan",
+        "AI in healthcare governance and patient safety guidance"
+      ]
+    },
+    {
+      "topic": "Taiwan healthcare practice",
+      "status": "to_be_added",
+      "suggested_sources": [
+        "Ministry of Health and Welfare policy materials",
+        "National Health Insurance Administration public information",
+        "Joint Commission of Taiwan SDM or patient engagement resources",
+        "Hospital reports on shared decision making implementation"
+      ]
+    },
+    {
+      "topic": "International AI SDM and clinical decision support examples",
+      "status": "initial_sources_added",
+      "sources": [
+        {
+          "name": "Mayo Clinic Platform real-world data and AI clinical research pilot",
+          "url": "https://arxiv.org/abs/2504.16090",
+          "use": "Evidence that leading academic medical centers are building AI translation platforms around standardized real-world data, validation, and clinical deployment."
+        },
+        {
+          "name": "AI framework to detect SDM in patient-doctor conversations",
+          "url": "https://arxiv.org/abs/2509.18439",
+          "use": "Example of AI being used to measure SDM quality in clinical conversations at scale."
+        },
+        {
+          "name": "NHS England Decision Support Tools",
+          "url": "https://www.england.nhs.uk/personalisedcare/shared-decision-making/decision-support-tools/",
+          "use": "Example of decision support tools embedded into care pathways and developed with clinicians, patients, and the public."
+        },
+        {
+          "name": "FDA Clinical Decision Support Software Guidance",
+          "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/clinical-decision-support-software",
+          "use": "Regulatory framing for transparent, clinician-reviewable clinical decision support software."
+        },
+        {
+          "name": "AI-based Clinical Decision Support for Primary Care: A Real-World Study",
+          "url": "https://arxiv.org/abs/2507.16947",
+          "use": "Real-world example showing that workflow-aligned AI CDS can reduce diagnostic and treatment errors while preserving clinician autonomy."
+        },
+        {
+          "name": "Cleveland Clinic ambient AI scribe deployment report",
+          "url": "https://www.businessinsider.com/cleveland-clinic-ambient-ai-scribe-reducing-doctor-workload-2026-06",
+          "use": "Press-reported example of large-scale ambient clinical documentation adoption and its relevance to visit summaries and patient-clinician interaction."
+        }
+      ]
+    },
+    {
+      "topic": "TANA and long-acting HIV treatment SDM",
+      "status": "tana_source_verified",
+      "searched_on": "2026-07-07",
+      "note": "TANA published a local SDM tool page on 2025-06-28 for treatment choice between daily oral therapy and long-acting injectable therapy. Web-facing content should keep therapy language at the class level and avoid naming specific therapies or active ingredients.",
+      "sources": [
+        {
+          "name": "TANA treatment choice SDM page",
+          "url": "https://www.tananurse.org.tw/news.aspx?nt=5&pid=6831&lang=cht",
+          "use": "Local Taiwan HIV nursing implementation anchor for SDM around oral maintenance therapy versus long-acting injectable therapy."
+        },
+        {
+          "name": "TANA SDM video",
+          "url": "https://www.youtube.com/watch?v=fNOU5JoaFjA&t=3s",
+          "use": "Embedded awareness and orientation video for the long-acting HIV treatment SDM page."
+        },
+        {
+          "name": "FDA approval announcement for long-acting injectable HIV treatment",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-extended-release-injectable-drug-regimen-adults-living-hiv",
+          "use": "Clinical background on the long-acting injectable HIV treatment category, eligibility framing, and adverse reactions."
+        },
+        {
+          "name": "NIH HIV guidelines: Optimizing Antiretroviral Therapy in the Setting of Viral Suppression",
+          "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-arv/optimizing-antiretroviral-therapy",
+          "use": "Guideline basis for regimen optimization, reasons to consider long-acting injectable therapy, and monitoring principles."
+        },
+        {
+          "name": "EMA recommendation for first long-acting injectable antiretroviral therapy",
+          "url": "https://www.ema.europa.eu/en/news/first-long-acting-injectable-antiretroviral-therapy-hiv-recommended-approval",
+          "use": "European regulatory context for long-acting injectable antiretroviral therapy."
+        }
+      ]
+    }
+  ],
+  "use_rule": "Before using this package for formal external presentations, proposals, or publications, add verifiable sources and update dates."
+}
